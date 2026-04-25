@@ -1,0 +1,22 @@
+[
+  {
+    "id": "9c64ea4b-ca0e-4cfb-b7eb-b0e110396373",
+    "createdAt": "2026-04-25T13:51:16.157Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "goalName": "APRIL - Trip ",
+    "targetAmount": 15000,
+    "savedAmount": 3500,
+    "deadline": "2026-04-30",
+    "status": "active"
+  },
+  {
+    "id": "ef059db8-3705-494a-9c60-3ed3459f1083",
+    "createdAt": "2026-04-25T13:52:12.565Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "goalName": "May - Marrige ",
+    "targetAmount": 5000,
+    "savedAmount": 4000,
+    "deadline": "2026-05-15",
+    "status": "active"
+  }
+]

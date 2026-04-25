@@ -1,0 +1,20 @@
+[
+  {
+    "id": "217c47a2-f6d6-4f93-a4d0-11dce0863a4b",
+    "createdAt": "2026-04-25T13:47:05.562Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "category": "EMI",
+    "monthlyLimit": 12000,
+    "usedAmount": 0,
+    "month": "2026-04"
+  },
+  {
+    "id": "b26bb35f-5458-48ed-af77-47d47aae4086",
+    "createdAt": "2026-04-25T13:47:59.804Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "category": "Education",
+    "monthlyLimit": 3000,
+    "usedAmount": 0,
+    "month": "2026-04"
+  }
+]

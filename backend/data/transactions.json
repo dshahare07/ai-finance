@@ -1,0 +1,100 @@
+[
+  {
+    "id": "21247695-559d-40c7-a394-743e85ed0537",
+    "createdAt": "2026-04-25T12:10:43.604Z",
+    "userId": "c544256d-5eaa-421b-bb56-6dfef24ffc71",
+    "type": "expense",
+    "category": "Food",
+    "amount": 250,
+    "note": "Lunch",
+    "paymentMode": "UPI",
+    "date": "2026-04-25"
+  },
+  {
+    "id": "44e9ec2d-9c0b-4c6e-bfe0-6a4975335f12",
+    "createdAt": "2026-04-25T13:41:49.683Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "type": "income",
+    "category": "Salary",
+    "amount": 35000,
+    "note": "Monthly Salary",
+    "paymentMode": "Bank Transfer",
+    "date": "2026-04-01"
+  },
+  {
+    "id": "c433715d-ee3a-4bf5-a05d-18219760e099",
+    "createdAt": "2026-04-25T13:42:07.719Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "type": "income",
+    "category": "Freelance",
+    "amount": 5000,
+    "note": "",
+    "paymentMode": "UPI",
+    "date": "2026-04-15",
+    "isRecurring": false,
+    "recurringFrequency": ""
+  },
+  {
+    "id": "b723355c-fd02-4b7e-ab96-62f4cdaea7d3",
+    "createdAt": "2026-04-25T13:43:20.491Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "type": "expense",
+    "category": "Travel",
+    "amount": 5000,
+    "note": "traveling expanses",
+    "paymentMode": "Cash",
+    "date": "2026-04-25",
+    "isRecurring": false,
+    "recurringFrequency": ""
+  },
+  {
+    "id": "734d0e3e-5077-47f0-8b8e-e3e113a5c9ed",
+    "createdAt": "2026-04-25T13:45:45.499Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "type": "expense",
+    "category": "Health",
+    "amount": 3000,
+    "note": "fever - heath issue",
+    "paymentMode": "UPI",
+    "date": "2026-04-08"
+  },
+  {
+    "id": "04a73157-3bd0-40f0-b375-15955edbdcf6",
+    "createdAt": "2026-04-25T14:27:03.123Z",
+    "userId": "5f8fed04-be34-4a68-939b-f1a11921b39a",
+    "type": "expense",
+    "category": "Subscription",
+    "amount": 499,
+    "note": "Netflix",
+    "paymentMode": "Card",
+    "date": "2026-04-25",
+    "isRecurring": true,
+    "recurringFrequency": "Monthly"
+  },
+  {
+    "id": "27a8b486-6683-43b8-ad37-b7152bf9304c",
+    "createdAt": "2026-04-25T14:29:36.784Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "type": "expense",
+    "category": "Rent",
+    "amount": 2300,
+    "note": "",
+    "paymentMode": "Cash",
+    "date": "2026-04-12",
+    "isRecurring": true,
+    "recurringFrequency": "Monthly"
+  },
+  {
+    "id": "6e148a88-4a9f-43a3-9f23-c80ae9401226",
+    "createdAt": "2026-04-25T14:31:47.999Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "type": "expense",
+    "category": "Other",
+    "amount": 5000,
+    "note": "Add ₹5000. Dinesh, Sir.",
+    "paymentMode": "UPI",
+    "date": "2026-04-25",
+    "isRecurring": false,
+    "recurringFrequency": ""
+  }
+]

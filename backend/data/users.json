@@ -1,0 +1,38 @@
+[
+  {
+    "id": "c544256d-5eaa-421b-bb56-6dfef24ffc71",
+    "createdAt": "2026-04-25T12:10:43.523Z",
+    "name": "Demo User",
+    "email": "demo12e45e2a@example.com",
+    "password": "$2b$10$a/RlITC3ZOmII2o8rXhXJOEEiHKjg5dSrrunDVCWokR4HnEG3/o3O",
+    "phone": "9999999999",
+    "monthlyIncome": 60000
+  },
+  {
+    "id": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "createdAt": "2026-04-25T12:18:48.575Z",
+    "name": "Dhammadip Yashwant Shahare",
+    "email": "dshahare07@gmail.com",
+    "password": "$2b$10$FUyjJ.jzOztjAmW5h1K2DuE2hJja4bH2dZKK66glDnTYU5dvWGYbm",
+    "phone": "9657368430",
+    "monthlyIncome": 30000
+  },
+  {
+    "id": "cef8d114-6595-46b7-bdc0-2ca67ce70ff7",
+    "createdAt": "2026-04-25T13:39:34.270Z",
+    "name": "Verify User",
+    "email": "verifyb0e9a673@example.com",
+    "password": "$2b$10$Q69vNYjJQVOaBTyozXJ4.OgcYYmPum/S.w6vhUHT3En/hkK15SVu6",
+    "phone": "9999999999",
+    "monthlyIncome": 60000
+  },
+  {
+    "id": "5f8fed04-be34-4a68-939b-f1a11921b39a",
+    "createdAt": "2026-04-25T14:27:03.040Z",
+    "name": "Recurring User",
+    "email": "recurring389dc7a2@example.com",
+    "password": "$2b$10$fdQGGyOlEH6hjaP.LIMGluXMu62yKj71n.9fOwvPPWwb1uWrsjDXC",
+    "phone": "9999999999",
+    "monthlyIncome": 60000
+  }
+]

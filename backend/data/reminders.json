@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fb85ca95-615a-44ba-8332-205d8f815b23",
+    "createdAt": "2026-04-25T13:52:49.586Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "title": "Electrical Bill",
+    "amount": 3800,
+    "dueDate": "2026-04-27",
+    "type": "Bill",
+    "status": "paid"
+  },
+  {
+    "id": "a3536887-6151-46e9-bd01-ab278af0d8f6",
+    "createdAt": "2026-04-25T13:53:25.211Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "title": " Car Loan",
+    "amount": 12000,
+    "dueDate": "2026-04-28",
+    "type": "EMI",
+    "status": "pending"
+  }
+]

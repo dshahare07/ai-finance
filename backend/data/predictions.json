@@ -1,0 +1,43 @@
+[
+  {
+    "id": "dfd50969-0a72-4db9-8eb6-313e3f1c0a9f",
+    "createdAt": "2026-04-25T12:56:40.545Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "month": "2026-04",
+    "predictedExpense": 0,
+    "predictedSavings": 30000,
+    "riskLevel": "Low",
+    "categoryPrediction": [],
+    "message": "Your spending trend is stable based on recent activity.",
+    "suggestions": [
+      "Set monthly budgets for your top spending categories.",
+      "Review recurring expenses and trim one non-essential cost.",
+      "Continue reserving a portion of income for emergency savings."
+    ]
+  },
+  {
+    "id": "1ad951d5-b952-49a2-a4ba-e44b83041ce3",
+    "createdAt": "2026-04-25T13:49:05.824Z",
+    "userId": "a3de9497-b5a8-4f07-857d-52859c7edd55",
+    "month": "2026-04",
+    "predictedExpense": 8000,
+    "predictedSavings": 32000,
+    "riskLevel": "Low",
+    "categoryPrediction": [
+      {
+        "name": "Travel",
+        "value": 5000
+      },
+      {
+        "name": "Health",
+        "value": 3000
+      }
+    ],
+    "message": "Your travel spending may stay elevated next month.",
+    "suggestions": [
+      "Keep category spending within your monthly budget limits.",
+      "Reduce travel spending by 10-15% to improve savings.",
+      "Continue reserving a portion of income for emergency savings."
+    ]
+  }
+]
